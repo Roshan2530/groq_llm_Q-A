@@ -1,0 +1,261 @@
+MACHINE LEARNING – COMPLETE LEARNING ROADMAP
+Source: GeeksforGeeks – Machine Learning Tutorial
+Last Updated: 1 October 2026
+INTRODUCTION TO MACHINE LEARNING
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn from data and make predictions or decisions without being explicitly programmed for every task.
+
+Machine Learning helps identify patterns, automate tasks, and improve predictions using historical data.
+
+Examples:
+- E-commerce: Analyzing customer behavior and predicting purchasing patterns.
+- Healthcare: Analyzing patient data to identify health trends.
+- Banking: Predicting loan approvals and detecting fraudulent transactions.
+- Education: Predicting student performance.
+
+MODULE 1: MACHINE LEARNING FUNDAMENTALS
+This module introduces the basic concepts of Machine Learning and explains how ML relates to Artificial Intelligence and Deep Learning.
+1. Introduction to Machine Learning
+2. Artificial Intelligence vs Machine Learning vs Deep Learning
+3. Machine Learning Workflow
+4. Applications of Machine Learning
+5. Types of Machine Learning
+MODULE 2: PYTHON FOR MACHINE LEARNING
+Python is widely used in Machine Learning because of its simple syntax and powerful libraries.
+
+Python Fundamentals
+1. Introduction to Python
+2. Variables
+3. Data Types
+4. Operators
+5. Conditional Statements
+6. Loops
+7. Functions
+8. Lists
+9. Tuples
+10. Sets
+11. Dictionaries
+12. File Handling
+13. Exception Handling
+Python Libraries for Machine Learning
+1. NumPy
+2. Pandas
+3. Matplotlib
+4. Seaborn
+5. Scikit-learn
+MODULE 3: MATHEMATICS FOR MACHINE LEARNING
+A basic understanding of mathematics helps explain how Machine Learning algorithms learn from data and optimize their performance.
+
+1. Probability
+- Basic Probability
+- Conditional Probability
+- Bayes' Theorem
+- Probability Distributions
+2. Statistics
+- Descriptive Statistics
+- Inferential Statistics
+- Mean, Median and Mode
+- Variance and Standard Deviation
+- Skewness and Kurtosis
+- Correlation
+- Pearson Correlation
+- Spearman Correlation
+3. Linear Algebra
+- Vectors
+- Matrices
+- Matrix Operations
+- Dot Product
+- Linear Equations
+4. Calculus
+- Differentiation
+- Partial Derivatives
+- Gradient Descent
+- Optimization
+MODULE 4: DATA PREPARATION
+Real-world data is often incomplete or inconsistent and needs to be prepared before building Machine Learning models.
+1. Introduction to Data Preparation
+2. Data Cleaning
+3. Handling Missing Values
+4. Outlier Detection and Treatment
+5. Splitting Data
+6. Feature Selection
+7. Feature Scaling
+8. Feature Engineering
+9. Feature Extraction
+10. Handling Imbalanced Data
+MODULE 5: EXPLORATORY DATA ANALYSIS (EDA)
+Exploratory Data Analysis helps understand datasets by identifying patterns, relationships, trends and unusual observations.
+1. Introduction to EDA
+2. Univariate Analysis
+3. Bivariate Analysis
+4. Multivariate Analysis
+5. Data Visualization
+6. Correlation Analysis
+7. Advanced EDA
+8. Data Distribution Analysis
+9. Outlier Analysis
+MODULE 6: SUPERVISED LEARNING
+Supervised Learning uses labeled data to make predictions on new data.
+
+There are two major categories:
+- Classification
+- Regression
+1. Linear Regression
+- Introduction to Linear Regression
+- Simple Linear Regression
+- Multiple Linear Regression
+- Cost Function
+2. Logistic Regression
+- Understanding Logistic Regression
+- Sigmoid Function
+- Cost Function in Logistic Regression
+- Binary Classification
+3. Decision Trees
+- Introduction to Decision Trees
+- Types of Decision Tree Algorithms
+- Decision Tree Classification
+- Decision Tree Regression
+4. K-Nearest Neighbors (KNN)
+- Introduction to KNN
+- KNN Algorithm
+- Distance Metrics
+- Decision Boundaries
+5. Naive Bayes
+- Introduction to Naive Bayes
+- Gaussian Naive Bayes
+- Multinomial Naive Bayes
+- Bernoulli Naive Bayes
+6. Support Vector Machines (SVM)
+- Understanding SVM
+- Linear SVM
+- Non-Linear SVM
+- Kernel Functions
+7. Ensemble Learning
+- Introduction to Ensemble Learning
+- Bagging
+- Boosting
+- AdaBoost
+- Gradient Boosting
+- XGBoost
+8. Random Forest
+- Introduction to Random Forest
+- Random Forest Classifier
+- Random Forest Regression
+- Feature Importance
+MODULE 7: MODEL EVALUATION AND OPTIMIZATION
+Model evaluation helps determine how well a model performs and whether it can generalize to unseen data.
+1. Confusion Matrix
+2. Accuracy
+3. Precision
+4. Recall
+5. F1-Score
+6. AUC-ROC Curve
+7. Regression Evaluation Metrics
+8. Cross-Validation
+9. Overfitting and Underfitting
+10. Bias-Variance Tradeoff
+11. Regularization
+12. Hyperparameter Tuning
+13. Model Selection
+14. Grid Search
+15. Randomized Search
+MODULE 8: UNSUPERVISED LEARNING
+Unsupervised Learning helps discover hidden patterns and relationships in unlabeled data.
+
+1. Clustering
+
+Centroid-Based Methods
+- K-Means Clustering
+- Elbow Method
+- K-Means++ Clustering
+Connectivity-Based Methods
+- Hierarchical Clustering
+- Agglomerative Clustering
+Density-Based Methods
+- DBSCAN
+- OPTICS
+Distribution-Based Methods
+- Gaussian Mixture Models
+- Expectation-Maximization Algorithm
+2. Dimensionality Reduction
+- Principal Component Analysis (PCA)
+- t-Distributed Stochastic Neighbor Embedding (t-SNE)
+- Non-Negative Matrix Factorization (NMF)
+- Independent Component Analysis (ICA)
+- Isomap
+3. Anomaly Detection and Association Rule Mining
+- Apriori Algorithm
+- FP-Growth Algorithm
+- Anomaly Detection
+MODULE 9: REINFORCEMENT LEARNING
+Reinforcement Learning is a type of Machine Learning in which an agent interacts with an environment and learns to make decisions by receiving rewards or penalties.
+
+1. Fundamental Methods
+- Markov Decision Processes (MDPs)
+- Bellman Equation
+- Value Iteration Algorithm
+2. Model-Free Methods
+- Q-Learning
+- SARSA
+3. Policy-Based Methods
+- REINFORCE Algorithm
+- Actor-Critic Algorithm
+- Asynchronous Advantage Actor-Critic (A3C)
+MODULE 10: SEMI-SUPERVISED AND SELF-SUPERVISED LEARNING
+These techniques are useful when labeled data is limited or expensive to obtain.
+1. Semi-Supervised Learning
+2. Semi-Supervised Classification
+3. Self-Training
+4. Self-Supervised Learning
+MODULE 11: TIME SERIES AND FORECASTING
+Forecasting models analyze historical data to predict future trends.
+1. Introduction to Time Series
+2. Seasonality
+3. Stationarity
+4. Exponential Smoothing
+5. ARIMA
+6. SARIMA
+7. Time Series Forecasting
+MODULE 12: DEPLOYMENT AND MLOPS
+A trained Machine Learning model must be integrated into an application or service to make its predictions accessible to users.
+
+1. Machine Learning Deployment
+- Model Deployment
+- Model Serialization
+- Pickle
+- Joblib
+2. ML Applications
+- Streamlit
+- Gradio
+3. ML APIs
+- Flask
+- FastAPI
+4. MLOps
+- Introduction to MLOps
+- CI/CD in MLOps
+- Model Monitoring
+- End-to-End MLOps
+MODULE 13: PROJECTS AND PRACTICE
+Projects help reinforce Machine Learning concepts by applying them to practical problems.
+
+Beginner Projects
+1. House Price Prediction
+2. Student Performance Prediction
+3. Iris Flower Classification
+4. Diabetes Prediction
+5. Movie Recommendation System
+Intermediate Projects
+1. Loan Approval Prediction
+2. Customer Churn Prediction
+3. Credit Card Fraud Detection
+4. Employee Attrition Prediction
+5. Sales Prediction
+Advanced Projects
+1. Customer Segmentation
+2. Stock Price Forecasting
+3. Recommendation Systems
+4. Anomaly Detection
+5. End-to-End Machine Learning Pipeline
+Interview Preparation
+- Machine Learning Interview Questions
+- Coding Interview Questions
+- Practical ML Problems
